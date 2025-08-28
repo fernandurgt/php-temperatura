@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="temperatura"/>
+        <attribute name="authors" value="fernando.sfelix"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 02:15:02 "/>
+        <attribute name="created" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NTlXMTEtMTsyMDI1LTA4LTE5OyIwMzoxODo1MyAiOzM2MTg="/>
+        <attribute name="edited" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NTlXMTEtMTsyMDI1LTA4LTI3OyIwMjoxNTowMiAiOzM7MzcxNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="temperaturaF, temperaturaC" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe a temperatura em celsius&quot;" newline="True"/>
+            <input variable="temperaturaC"/>
+            <assign variable="temperaturaF" expression="(temperaturaC * 9/5) + 32"/>
+            <output expression="&quot;A temperatura convertida para farenheit ser&#225;: &quot; &amp; temperaturaF" newline="True"/>
+            <comment text="Criar um programa onde o usu&#225;rio informe a temperatura em Celsius e o programa exiba o valor em Fahrenheit."/>
+        </body>
+    </function>
+</flowgorithm>
